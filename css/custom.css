@@ -507,7 +507,8 @@ section {
 }
     /* Increase padding-left for the 'Inicio' link in mobile menu */
     .navbar-nav .nav-link:first-child {
-        padding-left: 3.5em !important;
+        padding-left: 1rem;
+        padding-right: 1rem;
     }
 /* Resaltado personalizado para el enlace activo de la navbar */
 .nav-link.active, .nav-link.seccion-activa {
@@ -1261,7 +1262,7 @@ body {
 .btn-custom:hover, .badge-tech:hover {
     background: linear-gradient(90deg, #7afcb7 0%, #3ed8ff 100%);
     color: #181e23;
-    margin-left: 20px;
+    /* margin-left: 20px; */
 }
 
 .badge-tech {
